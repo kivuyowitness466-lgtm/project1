@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Honesty Visuals</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <style>
+    .font-display { font-family: 'Syne', sans-serif; }
+    .font-body { font-family: 'Montserrat', sans-serif; }
+  </style>
+</head>
+
+<body class="min-h-screen text-white overflow-x-hidden font-body antialiased bg-black">
+
+<!-- NAVBAR (Hii imeshatulia) -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-black/60 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+    <a href="/index.html" class="text-lg font-bold tracking-[0.25em] text-white uppercase font-display">
+      HONESTY<span class="text-amber-400 font-medium">VISUALS</span>
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center gap-8 text-[11px] font-semibold tracking-[0.2em] uppercase text-gray-400">
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="index.html">Home</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="about.html">About</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="services.html">Services</a></li>
+      <li><a class="text-white relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-full after:bg-amber-400 pb-1 font-bold font-display" href="portfolio.html">Portfolio</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="contact.html">Contact</a></li>
+    </ul>
+
+    <button id="menu-btn" class="md:hidden text-white text-2xl focus:outline-none">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-black/90 backdrop-blur-xl fixed inset-x-0 top-[77px] p-8 border-b border-white/5">
+    <ul class="flex flex-col items-center gap-6 text-xs uppercase tracking-[0.2em] font-medium text-gray-300">
+      <li><a href="index.html" class="hover:text-amber-400 transition">Home</a></li>
+      <li><a href="about.html" class="hover:text-amber-400 transition">About</a></li>
+      <li><a href="services.html" class="hover:text-amber-400 transition">Services</a></li>
+      <li><a href="portfolio.html" class="text-amber-400 font-bold">Portfolio</a></li>
+      <li><a href="contact.html" class="hover:text-amber-400 transition">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PORTFOLIO SECTION -->
+<section class="pt-36 pb-24 px-6 max-w-7xl mx-auto">
+  
+  <!-- Header Title -->
+  <div class="text-center space-y-3 mb-16">
+    <p class="text-[10px] font-bold tracking-[0.4em] uppercase text-amber-400">Selected Visual Works</p>
+    <h1 class="text-4xl md:text-5xl font-black uppercase tracking-tight font-display bg-gradient-to-b from-white to-neutral-400 bg-clip-text text-transparent">
+      Our Portfolio
+    </h1>
+    <div class="h-[1px] w-12 bg-amber-400 mx-auto mt-4"></div>
+  </div>
+
+  <!-- Filter Navigation Buttons -->
+  <div class="flex flex-wrap justify-center items-center gap-4 md:gap-8 mb-12 text-[11px] uppercase tracking-[0.2em] font-semibold text-neutral-400">
+    <button onclick="filterPortfolio('all')" class="filter-btn text-white border-b-2 border-amber-400 pb-1 transition-all duration-300">All Works</button>
+    <button onclick="filterPortfolio('photography')" class="filter-btn hover:text-white pb-1 transition-all duration-300">Photography</button>
+    <button onclick="filterPortfolio('videography')" class="filter-btn hover:text-white pb-1 transition-all duration-300">Videography</button>
+  </div>
+
+  <!-- Portfolio Grid Layout -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
+    
+    <!-- ==================== SAMPLE 01: PHOTOGRAPHY ITEM TEMPLATE (START) ==================== -->
+    <!-- MAELEZO: 
+         Tumia kiolezo hiki kwa ajili ya KAZI ZA PICHA (Photography).
+         Ukitaka kuiongeza, copy section hii yote, kisha badilisha src ya picha, Title, na Description.
+         Usisahau kuhakikisha 'photography' ipo kwenye class kama ilivyo hapa.
+    -->
+    <div class="portfolio-item photography relative aspect-[4/5] bg-neutral-900 group overflow-hidden border border-white/5 rounded transition-all duration-500">
+      
+      <!-- Project Image (Safisha src="" na weka picha yako hapa) -->
+      <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=800" 
+           alt="Photography Project Title" 
+           class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+      
+      <!-- Cinematic Dark Overlay -->
+      <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90 group-hover:via-black/20 transition-all duration-500"></div>
+      
+      <!-- Project Details Text -->
+      <div class="absolute bottom-0 left-0 w-full p-6 space-y-2 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+        <p class="text-[9px] uppercase tracking-widest font-bold text-amber-400">Photography</p>
+        <h3 class="text-xl font-bold font-display uppercase tracking-tight">Sample Picture Work</h3>
+        <p class="text-xs text-neutral-400 font-light opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Portrait or Still Shot Session</p>
+      </div>
+
+    </div>
+    <!-- ==================== SAMPLE 01: PHOTOGRAPHY ITEM TEMPLATE (END) ==================== -->
+
+    <!-- ==================== SAMPLE 02: VIDEOGRAPHY ITEM TEMPLATE (START) ==================== -->
+    <!-- MAELEZO: 
+         Tumia kiolezo hiki kwa ajili ya KAZI ZA VIDEO (Videography).
+         Ukitaka kuiongeza, copy section hii yote, kisha badilisha src ya thumbnail (image), Title, na Description.
+         Usisahau kuhakikisha 'videography' ipo kwenye class kama ilivyo hapa, na kuacha kile 'Play Button Icon' kikiwa wazi.
+    -->
+    <div class="portfolio-item videography relative aspect-[4/5] bg-neutral-900 group overflow-hidden border border-white/5 rounded transition-all duration-500">
+      
+      <!-- Project Video Thumbnail Image (Safisha src="" na weka picha ya kwanza ya video yako hapa) -->
+      <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=800" 
+           alt="Videography Project Title" 
+           class="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700">
+      
+      <!-- Cinematic Dark Overlay -->
+      <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90 group-hover:via-black/20 transition-all duration-500"></div>
+      
+      <!-- Play Button Icon (Hii imeachwa wazi kwa ajili ya kuonyesha kuwa ni Video) -->
+      <div class="absolute top-4 right-4 bg-black/60 text-amber-400 text-xs w-8 h-8 flex items-center justify-center rounded-full border border-white/10 group-hover:scale-110 group-hover:bg-amber-400 group-hover:text-black transition-all duration-500">
+        <i class="fa-solid fa-play text-[10px] ml-0.5"></i>
+      </div>
+
+      <!-- Project Details Text -->
+      <div class="absolute bottom-0 left-0 w-full p-6 space-y-2 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+        <p class="text-[9px] uppercase tracking-widest font-bold text-amber-400">Videography</p>
+        <h3 class="text-xl font-bold font-display uppercase tracking-tight">Sample Video Reel</h3>
+        <p class="text-xs text-neutral-400 font-light opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">Cinematic Drone or Commercial Shoot</p>
+      </div>
+
+    </div>
+    <!-- ==================== SAMPLE 02: VIDEOGRAPHY ITEM TEMPLATE (END) ==================== -->
+
+  </div>
+</section>
+
+<!-- SCRIPTS (Filter Logic bado ipo tayari) -->
+<script>
+  // Mobile Menu Logic
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // Portfolio Filtering Logic
+  function filterPortfolio(category) {
+    const items = document.querySelectorAll('.portfolio-item');
+    const buttons = document.querySelectorAll('.filter-btn');
+
+    buttons.forEach(btn => {
+      if(btn.textContent.toLowerCase().includes(category) || (category === 'all' && btn.textContent.toLowerCase().includes('all'))) {
+        btn.classList.add('text-white', 'border-b-2', 'border-amber-400');
+        btn.classList.remove('text-neutral-400');
+      } else {
+        btn.classList.remove('text-white', 'border-b-2', 'border-amber-400');
+        btn.classList.add('text-neutral-400');
+      }
+    });
+
+    items.forEach(item => {
+      if (category === 'all' || item.classList.contains(category)) {
+        item.style.display = 'block';
+        setTimeout(() => { item.style.opacity = '1'; }, 10);
+      } else {
+        item.style.opacity = '0';
+        setTimeout(() => { item.style.display = 'none'; }, 300);
+      }
+    });
+  }
+</script>
+
+</body>
+</html>

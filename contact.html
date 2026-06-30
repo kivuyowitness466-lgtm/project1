@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Honesty Visuals</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <style>
+    .font-display { font-family: 'Syne', sans-serif; }
+    .font-body { font-family: 'Montserrat', sans-serif; }
+    
+    /* Chrome, Safari, Edge, Opera: Ondoa mishale kwenye input za namba */
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen text-white overflow-x-hidden font-body antialiased bg-black">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-black/60 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+    <a href="/index.html" class="text-lg font-bold tracking-[0.25em] text-white uppercase font-display">
+      HONESTY<span class="text-amber-400 font-medium">VISUALS</span>
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center gap-8 text-[11px] font-semibold tracking-[0.2em] uppercase text-gray-400">
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="index.html">Home</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="about.html">About</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="services.html">Services</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="portfolio.html">Portfolio</a></li>
+      <li><a class="text-white relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-full after:bg-amber-400 pb-1 font-bold font-display" href="contact.html">Contact</a></li>
+    </ul>
+
+    <button id="menu-btn" class="md:hidden text-white text-2xl focus:outline-none">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-black/90 backdrop-blur-xl fixed inset-x-0 top-[77px] p-8 border-b border-white/5">
+    <ul class="flex flex-col items-center gap-6 text-xs uppercase tracking-[0.2em] font-medium text-gray-300">
+      <li><a href="index.html" class="hover:text-amber-400 transition">Home</a></li>
+      <li><a href="about.html" class="hover:text-amber-400 transition">About</a></li>
+      <li><a href="services.html" class="hover:text-amber-400 transition">Services</a></li>
+      <li><a href="portfolio.html" class="hover:text-amber-400 transition">Portfolio</a></li>
+      <li><a href="contact.html" class="text-amber-400 font-bold">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- CONTACT SECTION -->
+<section class="pt-36 pb-24 px-6 max-w-7xl mx-auto">
+  
+  <!-- Header Title -->
+  <div class="text-center space-y-3 mb-20">
+    <p class="text-[10px] font-bold tracking-[0.4em] uppercase text-amber-400">Get In Touch</p>
+    <h1 class="text-4xl md:text-5xl font-black uppercase tracking-tight font-display bg-gradient-to-b from-white to-neutral-400 bg-clip-text text-transparent">
+      Let's Connect
+    </h1>
+    <div class="h-[1px] w-12 bg-amber-400 mx-auto mt-4"></div>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+    
+    <!-- LEFT SIDE: Contact Info -->
+    <div class="lg:col-span-4 space-y-12">
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold font-display uppercase tracking-tight">Let's build something epic.</h2>
+        <p class="text-sm text-neutral-400 font-light leading-relaxed">
+          Have an upcoming project, brand campaign, or visual concept? Reach out today and let's bring it to life.
+        </p>
+      </div>
+
+      <div class="space-y-8">
+        <!-- Phone -->
+        <div class="flex items-center gap-5 group">
+          <div class="w-12 h-12 rounded-full bg-neutral-950 flex items-center justify-center text-amber-400 border border-white/5 group-hover:border-amber-400/50 transition-colors duration-300">
+            <i class="fa-solid fa-phone text-sm"></i>
+          </div>
+          <div>
+            <p class="text-[10px] font-bold text-neutral-500 uppercase tracking-widest">Call or WhatsApp</p>
+            <a href="tel:+255700000000" class="text-sm font-semibold hover:text-amber-400 transition">+255 700 000 000</a>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="flex items-center gap-5 group">
+          <div class="w-12 h-12 rounded-full bg-neutral-950 flex items-center justify-center text-amber-400 border border-white/5 group-hover:border-amber-400/50 transition-colors duration-300">
+            <i class="fa-solid fa-envelope text-sm"></i>
+          </div>
+          <div>
+            <p class="text-[10px] font-bold text-neutral-500 uppercase tracking-widest">Email Us</p>
+            <a href="mailto:info@honestyvisuals.com" class="text-sm font-semibold hover:text-amber-400 transition">info@honestyvisuals.com</a>
+          </div>
+        </div>
+
+        <!-- Location -->
+        <div class="flex items-center gap-5 group">
+          <div class="w-12 h-12 rounded-full bg-neutral-950 flex items-center justify-center text-amber-400 border border-white/5 group-hover:border-amber-400/50 transition-colors duration-300">
+            <i class="fa-solid fa-location-dot text-sm"></i>
+          </div>
+          <div>
+            <p class="text-[10px] font-bold text-neutral-500 uppercase tracking-widest">Location</p>
+            <p class="text-sm font-semibold text-neutral-300">Dar es Salaam / Arusha, Tanzania</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Media Icons Links -->
+      <div class="pt-4 space-y-3">
+        <p class="text-[10px] font-bold text-neutral-500 uppercase tracking-widest">Follow Our Journey</p>
+        <div class="flex items-center gap-4 text-neutral-400">
+          <a href="#" class="w-10 h-10 rounded-full bg-neutral-950 border border-white/5 flex items-center justify-center hover:text-amber-400 hover:border-amber-400/30 transition-all"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="w-10 h-10 rounded-full bg-neutral-950 border border-white/5 flex items-center justify-center hover:text-amber-400 hover:border-amber-400/30 transition-all"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="w-10 h-10 rounded-full bg-neutral-950 border border-white/5 flex items-center justify-center hover:text-amber-400 hover:border-amber-400/30 transition-all"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE: Premium Form -->
+    <div class="lg:col-span-8 bg-neutral-950/40 border border-white/5 rounded-2xl p-8 md:p-10">
+      <form action="#" method="POST" class="space-y-6">
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <!-- Full Name -->
+          <div class="space-y-2">
+            <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-400">Your Name *</label>
+            <input type="text" required name="name" 
+                   class="w-full bg-neutral-900/60 border border-white/5 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400 transition duration-300" 
+                   placeholder="John Doe">
+          </div>
+          
+          <!-- Email Address -->
+          <div class="space-y-2">
+            <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-400">Email Address *</label>
+            <input type="email" required name="email" 
+                   class="w-full bg-neutral-900/60 border border-white/5 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400 transition duration-300" 
+                   placeholder="johndoe@example.com">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <!-- Phone Number -->
+          <div class="space-y-2">
+            <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-400">Phone Number</label>
+            <input type="number" name="phone" 
+                   class="w-full bg-neutral-900/60 border border-white/5 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400 transition duration-300" 
+                   placeholder="+255 ...">
+          </div>
+          
+          <!-- Select Interested Service -->
+          <div class="space-y-2">
+            <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-400">Interested Service *</label>
+            <select required name="service" 
+                    class="w-full bg-neutral-900/60 border border-white/5 rounded px-4 py-3 text-sm text-neutral-400 focus:outline-none focus:border-amber-400 transition duration-300 appearance-none cursor-pointer">
+              <option value="" disabled selected class="bg-black">Select a Service</option>
+              <option value="direction" class="bg-black">Video Direction</option>
+              <option value="videography" class="bg-black">Videography</option>
+              <option value="drone" class="bg-black">Drone Piloting</option>
+              <option value="photography" class="bg-black">Photographer</option>
+              <option value="graphics" class="bg-black">Graphics Design</option>
+              <option value="social-media" class="bg-black">Social Media Management</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Project Message details -->
+        <div class="space-y-2">
+          <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-400">Project Details *</label>
+          <textarea required name="message" rows="5" 
+                    class="w-full bg-neutral-900/60 border border-white/5 rounded px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400 transition duration-300 resize-none" 
+                    placeholder="Tell us about your project, timeline, and vision..."></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="pt-2">
+          <button type="submit" 
+                  class="w-full sm:w-auto bg-amber-400 text-black font-semibold text-[11px] uppercase tracking-[0.2em] px-10 py-4 rounded hover:bg-white transition-colors duration-300">
+            Send Message <i class="fa-solid fa-paper-plane ml-2 text-[9px]"></i>
+          </button>
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- SCRIPTS -->
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+</body>
+</html>

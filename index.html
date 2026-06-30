@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Honesty Visuals | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Google Fonts ('Syne' kwa ajili ya vichwa vya habari vikubwa, 'Montserrat' kwa maandishi ya kawaida) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <style>
+    .font-display { font-family: 'Syne', sans-serif; }
+    .font-body { font-family: 'Montserrat', sans-serif; }
+  </style>
+</head>
+
+<body class="min-h-screen text-white overflow-x-hidden font-body antialiased bg-black">
+
+<!-- 
+  CINEMATIC FULL-SCREEN BACKGROUND 
+  Hapa unaweza kuacha link hii ya Unsplash au kuweka picha yako kutoka kwenye folda la assets:
+  Mfano: url('/assets/images/hero-bg.jpg')
+-->
+<div class="fixed inset-0 -z-10 bg-cover bg-center transition-transform duration-1000 transform scale-105" 
+     style="background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=1920');"></div>
+<!-- Dark cinematic gradient overlay na blur kidogo ili maandishi yasomeke vizuri -->
+<div class="fixed inset-0 -z-10 bg-gradient-to-t from-black/95 via-black/40 to-black/70 backdrop-blur-[1px]"></div>
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-6 py-8 flex justify-between items-center">
+    <!-- Logo yenye mguso wa dhahabu -->
+    <a href="/index.html" class="text-lg font-bold tracking-[0.25em] text-white uppercase font-display">
+      HONESTY<span class="text-amber-400 font-medium">VISUALS</span>
+    </a>
+
+    <!-- Desktop Menu (Anwani za kurasa zote ziko tayari hapa) -->
+    <ul class="hidden md:flex items-center gap-8 text-[11px] font-semibold tracking-[0.2em] uppercase text-gray-400">
+      <li><a class="text-white relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-full after:bg-amber-400 pb-1 font-bold font-display" href="/index.html">Home</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="about.html">About</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="services.html">Services</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="portfolio.html">Portfolio</a></li>
+      <li><a class="hover:text-amber-400 transition-colors duration-300 relative after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-amber-400 hover:after:w-full after:transition-all duration-300 pb-1" href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger for Mobile -->
+    <button id="menu-btn" class="md:hidden text-white text-2xl focus:outline-none">☰</button>
+  </div>
+
+  <!-- Mobile Menu (Inatumia muundo uleule usio na background nyeusi) -->
+  <div id="mobile-menu" class="hidden md:hidden bg-black/40 backdrop-blur-xl fixed inset-x-0 top-24 p-8 border-b border-white/5">
+    <ul class="flex flex-col items-center gap-6 text-xs uppercase tracking-[0.2em] font-medium text-gray-300">
+      <li><a href="index.html" class="text-amber-400 font-bold">Home</a></li>
+      <li><a href="about.html" class="hover:text-amber-400 transition">About</a></li>
+      <li><a href="services.html" class="hover:text-amber-400 transition">Services</a></li>
+      <li><a href="portfolio.html" class="hover:text-amber-400 transition">Portfolio</a></li>
+      <li><a href="contact.html" class="hover:text-amber-400 transition">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- MAIN HERO CONTENT -->
+<section class="min-h-screen flex flex-col justify-center items-center px-6 text-center max-w-5xl mx-auto relative pt-20">
+  
+  <!-- Jina Kuu la Brand yenye Soft Gold Gradient -->
+  <h1 class="text-5xl md:text-8xl font-extrabold tracking-tight uppercase bg-gradient-to-b from-white via-neutral-100 to-amber-200 bg-clip-text text-transparent font-display select-none drop-shadow-2xl py-2">
+    Honesty Visuals
+  </h1>
+
+  <!-- Maeneo unayobobea (Specialties) yenye rangi ya Amber -->
+  <p class="text-[10px] md:text-xs font-semibold tracking-[0.25em] uppercase mt-6 text-amber-400/90 max-w-3xl leading-relaxed">
+    Graphics <span class="mx-2 text-neutral-600 font-light">|</span> 
+    Drone Pilot <span class="mx-2 text-neutral-600 font-light">|</span> 
+    Videographer <span class="mx-2 text-neutral-600 font-light">|</span> 
+    Video Director <span class="mx-2 text-neutral-600 font-light">|</span> 
+    Photographer <span class="mx-2 text-neutral-600 font-light">|</span> 
+    Social Media Manager
+  </p>
+
+  <!-- Action Buttons zilizounganishwa na kurasa zake sahihi sasa -->
+  <div class="mt-12 flex flex-wrap justify-center gap-5">
+    <a href="portfolio.html" class="border border-amber-400/60 px-9 py-3 text-[11px] font-bold tracking-[0.2em] uppercase bg-transparent text-white hover:bg-amber-400 hover:text-black hover:tracking-[0.25em] transition-all duration-300 min-w-[150px] shadow-xl">
+      Work
+    </a>
+    <a href="contact.html" class="border border-amber-400/60 px-9 py-3 text-[11px] font-bold tracking-[0.2em] uppercase bg-transparent text-white hover:bg-amber-400 hover:text-black hover:tracking-[0.25em] transition-all duration-300 min-w-[150px] shadow-xl">
+      Contact
+    </a>
+  </div>
+
+  <!-- Social Media Icons zilizowekewa namba yako ya WhatsApp tayari -->
+  <div class="absolute bottom-12 flex justify-center gap-6">
+    <a href="https://www.instagram.com/_official.honesty?igsh=MWpobDI3bmdlZnU3bg==" target="_blank" aria-label="Instagram" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-sm text-neutral-400 hover:text-amber-400 hover:border-amber-400 hover:scale-110 transition-all duration-300 bg-black/10 backdrop-blur-sm">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://tiktok.com/@yourusername" target="_blank" aria-label="TikTok" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-sm text-neutral-400 hover:text-amber-400 hover:border-amber-400 hover:scale-110 transition-all duration-300 bg-black/10 backdrop-blur-sm">
+      <i class="fa-brands fa-tiktok"></i>
+    </a>
+    <a href="https://wa.me/255794292948" target="_blank" aria-label="WhatsApp" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-sm text-neutral-400 hover:text-amber-400 hover:border-amber-400 hover:scale-110 transition-all duration-300 bg-black/10 backdrop-blur-sm">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+</section>
+
+<!-- NAVIGATION SCRIPT FOR MOBILE MENU -->
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+</body>
+</html>
